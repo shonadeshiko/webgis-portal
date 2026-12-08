@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-ltTMkOg7/HlkQP4IeFIgH79EyHc8syusTJOt4S48DLE='; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>WebGIS ポータル | shonadeshiko</title>
+<style>:root{--bg:#f6f7f4;--fg:#1f2a24;--mut:#5b6660;--acc:#2f6b4f;--card:#fff;--line:#dde3dd}
+@media (prefers-color-scheme:dark){:root{--bg:#141815;--fg:#e6ebe7;--mut:#9aa59f;--acc:#7cc2a0;--card:#1d231f;--line:#2e3631}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:var(--acc);color:#fff;padding:36px 0 20px}
+@media (prefers-color-scheme:dark){header{background:#1f3a2d}}
+header h1{margin:0 0 4px;font-size:1.9rem;letter-spacing:.04em}
+header p{margin:0 0 16px;opacity:.92}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:4px 14px;font-size:.9rem}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.18)}
+nav span{margin-left:6px;opacity:.75}
+.note{color:var(--mut);font-size:.9rem;margin:20px 0 0}
+section{padding-top:28px}
+h2{font-size:1.3rem;margin:0;border-left:5px solid var(--acc);padding-left:10px}
+.intro{color:var(--mut);margin:4px 0 14px;font-size:.95rem}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card a{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.card a:hover,.card a:focus-visible{border-color:var(--acc);transform:translateY(-2px)}
+.card h3{margin:0 0 4px;font-size:1.05rem;color:var(--acc)}
+.card p{margin:0 0 10px;font-size:.9rem;color:var(--mut);flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem}
+.tag{border:1px solid var(--line);border-radius:4px;padding:0 6px}
+.heavy{border-color:#c98a2b;color:#c98a2b}
+.date{margin-left:auto;color:var(--mut)}
+code{display:block;margin-top:6px;font-size:.72rem;color:var(--mut);overflow-wrap:anywhere}
+footer{color:var(--mut);font-size:.85rem;padding:32px 20px 40px}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>WebGIS ポータル</h1>
+<p>GitHub Pagesで公開しているWebGISの一覧です（33件）。カードを押すと各地図が開きます。</p>
+<nav><a href="#s0">流域GIS解析プラットフォーム<span>3</span></a><a href="#s1">緑地・グリーンインフラ<span>10</span></a><a href="#s2">災害・孤立可能性<span>16</span></a><a href="#s3">開発圧・都市<span>4</span></a></nav></div></header>
+<main class="wrap">
+<p class="note">「約○MB」の付いた地図はデータを1ファイルに埋め込んでいるため、開くまでに時間がかかります。スマートフォンではWi‑Fi環境での閲覧をおすすめします。</p>
+<section id="s0"><h2>流域GIS解析プラットフォーム</h2><p class="intro">標高・地形・土地被覆などをラスタ解析し、ポテンシャルを可視化した地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/gisdata/" rel="noopener">
+<h3>印旛沼流域 GIS解析マップ</h3><p>千葉県印旛沼流域全体を対象にした空間演算・ラスタ解析の結果。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-10</span></div>
+<code>gisdata/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/inzaidata/" rel="noopener">
+<h3>印旛沼流域 GIS解析マップ（白井・印西 高解像度版）</h3><p>白井市・印西市に絞った高解像度版。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-10</span></div>
+<code>inzaidata/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/shimamotodata/" rel="noopener">
+<h3>京都・大阪 GIS解析マップ</h3><p>京都府・大阪府の広域を対象にした同じ解析の広域版。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-09</span></div>
+<code>shimamotodata/</code></a></li></ul></section><section id="s1"><h2>緑地・グリーンインフラ</h2><p class="intro">緑のネットワーク、緑地の価値、樹木被覆の変化に関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/bau_tokyo.html" rel="noopener">
+<h3>東京都 緑地の価値と開発リスク（試作）</h3><p>生物多様性クレジットの追加性を考えるための500mメッシュ試作。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-11</span></div>
+<code>useupload/bau_tokyo.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/33300_jp.html" rel="noopener">
+<h3>都市の 3-30-300</h3><p>「3本の木・30%の樹冠・300mの公園」指標の地図。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-11</span></div>
+<code>useupload/33300_jp.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/utakimap.html" rel="noopener">
+<h3>御嶽（うたき）マップ</h3><p>沖縄の御嶽の分布。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="date">更新 2026-09</span></div>
+<code>greennetwork/utakimap.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/modigreennet.html" rel="noopener">
+<h3>緑のネットワーク（改良版）</h3><p>都心部の緑を集約したネットワーク。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約30MB</span><span class="date">更新 2026-01</span></div>
+<code>greennetwork/modigreennet.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/greenprice.html" rel="noopener">
+<h3>土地利用の価値変化マップ</h3><p>500mメッシュでの土地利用の価値の変化。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約54MB</span><span class="date">更新 2025-12</span></div>
+<code>greennetwork/greenprice.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/sampledata/data/kepler_greendata.html" rel="noopener">
+<h3>緑地価値データ 2017年／2024年</h3><p>2時点の緑地価値とその差分。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約62MB</span><span class="date">更新 2025-10</span></div>
+<code>sampledata/data/kepler_greendata.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/keplerdata.html" rel="noopener">
+<h3>街路樹データあり／なしの比較</h3><p>街路樹を含めた場合と含めない場合の緑の比較。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約79MB</span><span class="date">更新 2025-07</span></div>
+<code>greennetwork/keplerdata.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/Invest_habitatmap.html" rel="noopener">
+<h3>生息地質（InVEST Habitat Quality）</h3><p>InVESTで算出した生息地の質。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約35MB</span><span class="date">更新 2025-04</span></div>
+<code>greennetwork/Invest_habitatmap.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/" rel="noopener">
+<h3>緑のネットワーク（東京湾岸）</h3><p>緑のネットワーク解析結果の画像を地図に重ねたもの。</p>
+<div class="meta"><span class="tag">Leaflet (qgis2web)</span><span class="date">更新 2025-02</span></div>
+<code>greennetwork/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/treecovernetwork/treecover.html" rel="noopener">
+<h3>森林ネットワークの経年変化（2000→2023）</h3><p>Tree cover lossデータから2000年と2023年の森林の連続性とその差分。</p>
+<div class="meta"><span class="tag">Leaflet (qgis2web)</span><span class="date">更新 2024-08</span></div>
+<code>treecovernetwork/treecover.html</code></a></li></ul></section><section id="s2"><h2>災害・孤立可能性</h2><p class="intro">地震や土砂災害で孤立する可能性のある地域のモンテカルロ分析などです。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/nakaitorafupater.html" rel="noopener">
+<h3>南海トラフ 土砂災害パターン別</h3><p>通常・最大・土砂災害パターンの比較。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約55MB</span><span class="date">更新 2026-11</span></div>
+<code>useupload/nakaitorafupater.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/greatearthquake_sample.html" rel="noopener">
+<h3>巨大地震想定の被害</h3><p>巨大地震を想定した係数での結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約87MB</span><span class="date">更新 2026-11</span></div>
+<code>useupload/greatearthquake_sample.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/normalearthquake_sample.html" rel="noopener">
+<h3>通常地震想定の被害</h3><p>通常地震の係数での結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約86MB</span><span class="date">更新 2026-11</span></div>
+<code>useupload/normalearthquake_sample.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/conpairnomal.html" rel="noopener">
+<h3>南海トラフと閉塞率の比較</h3><p>南海トラフ地震の予測と通常時の孤立可能性の比較（H3）。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="date">更新 2026-10</span></div>
+<code>useupload/conpairnomal.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/nankai_isolate.html" rel="noopener">
+<h3>南海トラフ地震 孤立可能性集落</h3><p>南海トラフ地震で孤立する可能性のある集落。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約88MB</span><span class="date">更新 2026-10</span></div>
+<code>useupload/nankai_isolate.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/nankai_did.html" rel="noopener">
+<h3>DID人口集中地区のモンテカルロ分析</h3><p>南海トラフ想定でのDIDの分析。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約89MB</span><span class="date">更新 2026-09</span></div>
+<code>useupload/nankai_did.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/nankaitorafu.html" rel="noopener">
+<h3>南海トラフ限定版</h3><p>南海トラフ想定区域に絞った全国1kmメッシュ。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約76MB</span><span class="date">更新 2026-08</span></div>
+<code>useupload/nankaitorafu.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/analysis.html" rel="noopener">
+<h3>孤立可能性地域と飛行着陸想定場所</h3><p>孤立可能性のある地域と、着陸候補地（面積順）。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約75MB</span><span class="date">更新 2026-08</span></div>
+<code>useupload/analysis.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/ohter/area_isolated.html" rel="noopener">
+<h3>人口規模別の孤立地域</h3><p>1,000人・10,000人・50,000人以上の地域。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約23MB</span><span class="date">更新 2026-08</span></div>
+<code>useupload/ohter/area_isolated.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolate_modi.html" rel="noopener">
+<h3>孤立可能性（改良版）</h3><p>1万人以上のエリアを対象にした改良版。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約80MB</span><span class="date">更新 2026-06</span></div>
+<code>greennetwork/isolate_modi.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolated_20km.html" rel="noopener">
+<h3>孤立可能性 20km収束</h3><p>20kmでの収束結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約55MB</span><span class="date">更新 2026-05</span></div>
+<code>greennetwork/isolated_20km.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolatedarea_5km.html" rel="noopener">
+<h3>孤立可能性 5km収束</h3><p>5kmでの収束結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約49MB</span><span class="date">更新 2026-05</span></div>
+<code>greennetwork/isolatedarea_5km.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolated_result.html" rel="noopener">
+<h3>計算収束と1回目のモンテカルロ</h3><p>収束結果と1回目のサンプルの比較。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約80MB</span><span class="date">更新 2026-05</span></div>
+<code>greennetwork/isolated_result.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolateearthquake2.html" rel="noopener">
+<h3>地震時の孤立可能性（1kmメッシュ）</h3><p>地震を想定した1kmメッシュの結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約57MB</span><span class="date">更新 2026-02</span></div>
+<code>greennetwork/isolateearthquake2.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolatepotential.html" rel="noopener">
+<h3>孤立可能性ポテンシャル</h3><p>データを軽量化したポテンシャル図。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約86MB</span><span class="date">更新 2026-01</span></div>
+<code>greennetwork/isolatepotential.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/greennetwork/isolatedarea.html" rel="noopener">
+<h3>孤立可能性地域（初期版）</h3><p>メッシュ解析の初期結果。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約55MB</span><span class="date">更新 2026-01</span></div>
+<code>greennetwork/isolatedarea.html</code></a></li></ul></section><section id="s3"><h2>開発圧・都市</h2><p class="intro">開発圧や流域の土地利用シナリオに関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/" rel="noopener">
+<h3>多摩川流域 人口・土地利用×降雨シナリオ</h3><p>気候シナリオ別の流出係数を500mメッシュで試算するシミュレータ。</p>
+<div class="meta"><span class="tag">独自</span><span class="date">更新 2026-08</span></div>
+<code>useupload/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/pressdata500m/" rel="noopener">
+<h3>開発圧（500m）</h3><p>開発圧データの更新版。</p>
+<div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約81MB</span><span class="date">更新 2025-01</span></div>
+<code>pressdata500m/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/pressdata/press/2kmpress.html" rel="noopener">
+<h3>開発圧（2km）</h3><p>2kmメッシュの開発圧。</p>
+<div class="meta"><span class="tag">OpenLayers (qgis2web)</span><span class="date">更新 2024-08</span></div>
+<code>pressdata/press/2kmpress.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/sampledata/data/" rel="noopener">
+<h3>東京 旧版地図の重ね合わせ</h3><p>1917年の東京の地図を淡色地図・標高図と重ねたもの。</p>
+<div class="meta"><span class="tag">OpenLayers (qgis2web)</span><span class="date">更新 2025-09</span></div>
+<code>sampledata/data/</code></a></li></ul></section>
+</main>
+<footer class="wrap"><p>各地図で使用しているデータの出典は、それぞれの地図・リポジトリの記載に従います。<br>ソース: <a href="https://github.com/shonadeshiko" rel="noopener">github.com/shonadeshiko</a></p></footer>
+</body>
+</html>
+

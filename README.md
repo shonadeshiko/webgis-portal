@@ -1,2 +1,9 @@
 # webgis-portal
-全体のポータルサイトを想定
+
+GitHub Pagesで公開しているWebGISをまとめたポータルページです。
+
+公開URL: https://shonadeshiko.github.io/webgis-portal/
+
+- `index.html` 1ファイルだけの静的ページです（JavaScript・外部ライブラリ・アクセス解析なし）。
+- Content-Security-Policy は `<style>` の SHA-256 ハッシュで許可しています。CSSを変更したときは、CSPの `sha256-...` も新しいハッシュに置き換えてください。
+- 地図を追加するときは、該当セクションの `<ul class="grid">` に `<li class="card">` を1つ追加します。
