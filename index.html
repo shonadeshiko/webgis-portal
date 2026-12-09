@@ -41,8 +41,8 @@ footer a{color:var(--acc)}
 </head>
 <body>
 <header><div class="wrap"><h1>WebGIS ポータル</h1>
-<p>GitHub Pagesで公開しているWebGISの一覧です（20件）。カードを押すと各地図が開きます。</p>
-<nav><a href="#s0">流域GIS解析プラットフォーム<span>3</span></a><a href="#s1">緑地・グリーンインフラ<span>10</span></a><a href="#s2">災害・孤立可能性<span>3</span></a><a href="#s3">開発圧・都市<span>4</span></a></nav></div></header>
+<p>GitHub Pagesで公開しているWebGISの一覧です（23件）。カードを押すと各地図が開きます。</p>
+<nav><a href="#s0">流域GIS解析プラットフォーム<span>3</span></a><a href="#s1">緑地・グリーンインフラ<span>11</span></a><a href="#s2">災害・孤立可能性<span>4</span></a><a href="#s3">開発圧・都市<span>5</span></a></nav></div></header>
 <main class="wrap">
 <p class="note">「約○MB」の付いた地図はデータを1ファイルに埋め込んでいるため、開くまでに時間がかかります。スマートフォンではWi‑Fi環境での閲覧をおすすめします。<br>プレビュー画像は各地図のデータから自動で描いたもので、背景地図や配色は実際の地図と異なる場合があります。</p>
 <section id="s0"><h2>流域GIS解析プラットフォーム</h2><p class="intro">標高・地形・土地被覆などのラスタ解析から、グリーンインフラ（GI）の保全・開発圧のスコアを出した地図です。地図上で範囲を指定して集計もできます。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/gisdata/" rel="noopener"><img src="thumbs/gisdata.webp" width="640" height="400" loading="lazy" alt="印旛沼流域 GIS解析マップのプレビュー">
@@ -54,7 +54,10 @@ footer a{color:var(--acc)}
 <code>inzaidata/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/shimamotodata/" rel="noopener"><img src="thumbs/shimamotodata.webp" width="640" height="400" loading="lazy" alt="京都・大阪 GIS解析マップのプレビュー">
 <h3>京都・大阪 GIS解析マップ</h3><p>京都府・大阪府の500mメッシュを、GI保全スコア・開発圧スコア・優先度ランク・森林率・市街地率で色分け。クリックした地点の周りの各ラスタの統計値を計算できます。</p>
 <div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-09</span></div>
-<code>shimamotodata/</code></a></li></ul></section><section id="s1"><h2>緑地・グリーンインフラ</h2><p class="intro">緑のネットワーク、緑地の価値と失われるリスク、樹木被覆の変化に関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/bau_tokyo.html" rel="noopener"><img src="thumbs/bau_tokyo.webp" width="640" height="400" loading="lazy" alt="東京都 緑地の価値と開発リスク（試作）のプレビュー">
+<code>shimamotodata/</code></a></li></ul></section><section id="s1"><h2>緑地・グリーンインフラ</h2><p class="intro">緑のネットワーク、緑地の価値と失われるリスク、樹木被覆の変化に関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/newtown_greennet/" rel="noopener"><img src="thumbs/newtown_greennet.webp" width="640" height="400" loading="lazy" alt="ニュータウンの樹冠のつながり方（試算）のプレビュー">
+<h3>ニュータウンの樹冠のつながり方（試算）</h3><p>多摩・港北・千葉の3つのニュータウンで、区域内の樹冠が周りの樹林とどうつながるかをシジュウカラ（400m）の移動を想定して試算。樹冠パッチをつながりへの寄与（dPC）で色分けし、千葉では谷津の斜面林や1976年の田も重ねられます。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-12</span></div>
+<code>useupload/newtown_greennet/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/bau_tokyo.html" rel="noopener"><img src="thumbs/bau_tokyo.webp" width="640" height="400" loading="lazy" alt="東京都 緑地の価値と開発リスク（試作）のプレビュー">
 <h3>東京都 緑地の価値と開発リスク（試作）</h3><p>500mメッシュで ①緑地の価値（ストック） ②4年間に失われる見込み ③開発確率 ④価値と失われる見込みのずれ を切り替えて表示。生物多様性クレジットの「追加性」を考えるための試作で、2020→2024年に実際に開発されたメッシュも重ねられます。</p>
 <div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-11</span></div>
 <code>useupload/bau_tokyo.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/33300_jp.html" rel="noopener"><div class="noimg">プレビュー画像なし</div>
@@ -84,7 +87,10 @@ footer a{color:var(--acc)}
 <code>greennetwork/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/treecovernetwork/treecover.html" rel="noopener"><img src="thumbs/treecover.webp" width="640" height="400" loading="lazy" alt="森林ネットワークの経年変化（2000→2023）のプレビュー">
 <h3>森林ネットワークの経年変化（2000→2023）</h3><p>Tree cover lossデータから2000年と2023年の森林を作り、100mバッファでつながりを計算。両年のネットワークとその差分（失われた部分）を重ねて見られます。</p>
 <div class="meta"><span class="tag">Leaflet (qgis2web)</span><span class="date">更新 2024-08</span></div>
-<code>treecovernetwork/treecover.html</code></a></li></ul></section><section id="s2"><h2>災害・孤立可能性</h2><p class="intro">地震や土砂災害で集落が孤立する可能性を、全国1kmメッシュでモンテカルロ計算した地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/nakaitorafupater.html" rel="noopener"><img src="thumbs/nankai_pattern.webp" width="640" height="400" loading="lazy" alt="南海トラフ 土砂災害パターン別のプレビュー">
+<code>treecovernetwork/treecover.html</code></a></li></ul></section><section id="s2"><h2>災害・孤立可能性</h2><p class="intro">地震や津波・土砂災害で集落が孤立する可能性を、モンテカルロ計算で示した地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/nankai_isolation/" rel="noopener"><img src="thumbs/nankai_isolation.webp" width="640" height="400" loading="lazy" alt="南海トラフ道路孤立マップのプレビュー">
+<h3>南海トラフ道路孤立マップ</h3><p>南海トラフ巨大地震で、津波と土砂で道路が塞がり人口集中地区（DID）へ行けなくなる確率を約2kmの格子で表示。道路を塞ぐ強さの条件を切り替えられ、どの条件でも孤立する地域や津波による途絶も色分けされています。</p>
+<div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-12</span></div>
+<code>useupload/nankai_isolation/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/nakaitorafupater.html" rel="noopener"><img src="thumbs/nankai_pattern.webp" width="640" height="400" loading="lazy" alt="南海トラフ 土砂災害パターン別のプレビュー">
 <h3>南海トラフ 土砂災害パターン別</h3><p>南海トラフ地震を想定し、通常・最大・土砂災害の3パターンで孤立する確率と、孤立する人口の期待値を比較できる地図。</p>
 <div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約55MB</span><span class="date">更新 2026-11</span></div>
 <code>useupload/nakaitorafupater.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/greatearthquake_sample.html" rel="noopener"><img src="thumbs/great_eq.webp" width="640" height="400" loading="lazy" alt="巨大地震想定の被害のプレビュー">
@@ -93,7 +99,10 @@ footer a{color:var(--acc)}
 <code>useupload/greatearthquake_sample.html</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/normalearthquake_sample.html" rel="noopener"><img src="thumbs/normal_eq.webp" width="640" height="400" loading="lazy" alt="通常地震想定の被害のプレビュー">
 <h3>通常地震想定の被害</h3><p>通常規模の地震の係数で計算した到達失敗確率を、色と高さで表示。上の巨大地震想定と見比べられます。</p>
 <div class="meta"><span class="tag">Kepler.gl</span><span class="tag heavy" title="読み込みに時間がかかります">約86MB</span><span class="date">更新 2026-11</span></div>
-<code>useupload/normalearthquake_sample.html</code></a></li></ul></section><section id="s3"><h2>開発圧・都市</h2><p class="intro">開発圧や流域の土地利用シナリオに関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/" rel="noopener"><img src="thumbs/tamagawa.webp" width="640" height="400" loading="lazy" alt="多摩川流域 人口・土地利用×降雨シナリオのプレビュー">
+<code>useupload/normalearthquake_sample.html</code></a></li></ul></section><section id="s3"><h2>開発圧・都市</h2><p class="intro">開発圧や流域の土地利用シナリオに関する地図です。</p><ul class="grid"><li class="card"><a href="https://shonadeshiko.github.io/useupload/tokku_green_value/" rel="noopener"><img src="thumbs/tokku_green_value.webp" width="640" height="400" loading="lazy" alt="都市再生特別地区の緑と緩和容積のプレビュー">
+<h3>都市再生特別地区の緑と緩和容積</h3><p>東京都区部の都市再生特別地区63地区について、容積の緩和で生まれた床の価値と、竣工後に増えた緑の価値（InVESTによる雨水・炭素・暑さ・メンタルの資産額）を比べた地図。都市再生緊急整備地域の範囲も線で重ねられます。</p>
+<div class="meta"><span class="tag">Leaflet</span><span class="date">更新 2026-12</span></div>
+<code>useupload/tokku_green_value/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/useupload/" rel="noopener"><img src="thumbs/tamagawa.webp" width="640" height="400" loading="lazy" alt="多摩川流域 人口・土地利用×降雨シナリオのプレビュー">
 <h3>多摩川流域 人口・土地利用×降雨シナリオ</h3><p>多摩川流域の500mメッシュ（4,381件）で、人口シナリオ（社人研中位／SSP1-2.6／SSP5-8.5）と降雨倍率を変えると、流出係数と土地被覆構成がどう変わるかを試算するシミュレータ。</p>
 <div class="meta"><span class="tag">MapLibre</span><span class="date">更新 2026-08</span></div>
 <code>useupload/</code></a></li><li class="card"><a href="https://shonadeshiko.github.io/pressdata500m/" rel="noopener"><img src="thumbs/pressdata500m.webp" width="640" height="400" loading="lazy" alt="開発圧（500m）のプレビュー">
