@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Fz3v0uW9OcS7fQ/plXjZ1kewCdf/OteHWp5J1tWfwvE='; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-rE/4/A8jvsm5hAPoweoU/4QrUiKcOZ8LV2cvp0MW7p8='; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>WebGIS ポータル | shonadeshiko</title>
 <style>:root{--bg:#f3f7f4;--fg:#16302b;--mut:#5d6f69;--card:#fff;--line:#d8e3dd;--deep:#0f3d3a;--c0:#2a74b0;--c1:#2f8f57;--c2:#d9573f;--c3:#c98a16}
@@ -81,12 +81,21 @@ footer a{color:var(--deep)}
 .mosaic img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 @media (max-width:860px){.mosaic{transform:none}.mosaic a:nth-child(3n+2){transform:none}}
 @media (prefers-color-scheme:dark){.hero{background:#14201c;background-image:repeating-radial-gradient(circle at 85% 30%,transparent 0 38px,rgba(255,255,255,.04) 38px 39px)}.hero h1{color:#e4eee9}.recent,.toc{background:rgba(24,34,31,.85)}.toc a:hover{background:var(--card)}.mosaic a{border-color:#22302b;background:#22302b}footer{background:#14201c}footer a{color:#e4eee9}}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:0}
+.brand{font-size:.78rem;letter-spacing:.25em;font-weight:800;color:var(--deep)}
+.tabs{display:flex;gap:4px}
+.tabs a{white-space:nowrap;color:var(--fg);text-decoration:none;font-size:.88rem;padding:6px 14px;border-radius:999px}
+.tabs a:hover,.tabs a:focus-visible{background:rgba(255,255,255,.85);color:var(--deep)}
+.herowrap{padding-top:40px}
+@media (max-width:860px){.tabs a{padding:6px 9px;font-size:.82rem}.herowrap{padding-top:24px}}
+@media (prefers-color-scheme:dark){.brand{color:#8fd3b4}.tabs a:hover{background:rgba(255,255,255,.08);color:#fff}}
+@media (max-width:520px){.brand{display:none}.topbar{justify-content:flex-end}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap herowrap">
+<header class="hero"><div class="wrap topbar"><span class="brand">WEBGIS ATLAS</span><nav class="tabs"><a href="#s0">地図一覧</a><a href="https://shonadeshiko.github.io/greennetwork/gis-casebook.html" rel="noopener">作者について</a><a href="https://github.com/shonadeshiko" rel="noopener">GitHub</a></nav></div><div class="wrap herowrap">
 <div class="herotext">
-<p class="kicker">WEBGIS ATLAS / shonadeshiko</p>
+<p class="kicker">shonadeshiko</p>
 <h1>WebGIS<br>ポータル</h1>
 <p class="lead">GitHub Pagesで公開しているWebGISの一覧です。カードを押すと各地図が開きます。</p>
 <div class="recent"><p>最近追加・更新した地図</p><ul><li><a href="https://shonadeshiko.github.io/es-value-map/tokyo/" class="c1"><i></i>東京都 生態系サービスの価値の地図</a></li><li><a href="https://shonadeshiko.github.io/useupload/newtown_greennet/" class="c1"><i></i>ニュータウンの樹冠のつながり方（試算）</a></li><li><a href="https://shonadeshiko.github.io/useupload/33300_scenario/" class="c1"><i></i>3-30-300 の介入シナリオ（墨田区・世田谷区）</a></li><li><a href="https://shonadeshiko.github.io/useupload/rice_hub_hazard/" class="c2"><i></i>米の流通在庫の置き場所と災害ハザード</a></li></ul></div>
@@ -177,7 +186,7 @@ footer a{color:var(--deep)}
 <div class="meta"><span class="tag">OpenLayers (qgis2web)</span><span class="date">更新 2025-09</span></div>
 <code>/sampledata/data/</code></div></a></li></ul></section>
 </main>
-<footer><div class="wrap"><p class="fl">WEBGIS ATLAS</p><p>作者について: <a href="https://shonadeshiko.github.io/greennetwork/gis-casebook.html" rel="noopener">GIS Casebook</a>（ページ上部の「作者について」から経歴などをご覧いただけます）<br>各地図で使用しているデータの出典は、それぞれの地図・リポジトリの記載に従います。<br>ソース: <a href="https://github.com/shonadeshiko" rel="noopener">github.com/shonadeshiko</a></p></div></footer>
+<footer><div class="wrap"><p class="fl">WEBGIS ATLAS</p><p>作者について: <a href="https://shonadeshiko.github.io/greennetwork/gis-casebook.html" rel="noopener">プロフィール（GIS Casebook）</a><br>各地図で使用しているデータの出典は、それぞれの地図・リポジトリの記載に従います。<br>ソース: <a href="https://github.com/shonadeshiko" rel="noopener">github.com/shonadeshiko</a></p></div></footer>
 </body>
 </html>
 
