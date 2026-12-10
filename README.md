@@ -7,6 +7,7 @@ GitHub Pagesで公開しているWebGISをまとめたポータルページで�
 - `index.html` 1ファイルだけの静的ページです（JavaScript・外部ライブラリ・アクセス解析なし）。
 - Content-Security-Policy は `<style>` の SHA-256 ハッシュで許可しています。CSSを変更したときは、CSPの `sha256-...` も新しいハッシュに置き換えてください。
 - 地図を追加するときは、該当セクションの `<ul class="grid">` に `<li class="card">` を1つ追加します。
+- プレビュー画像はカード用 `thumbs/<名前>.webp`（480×300）と、トップのモザイク用 `thumbs/s/<名前>.webp`（360×225）の2種類です。どちらもWebP（品質72）にしています。
 - `thumbs/` のプレビュー画像は、各地図のデータ（GeoJSON・Kepler.glの埋め込みデータ・PNG）から自動で描画したものです。陸地の輪郭は Natural Earth（パブリックドメイン）を使っています。
 
 ## 新しい地図を追加するとき
